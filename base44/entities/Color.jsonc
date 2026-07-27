@@ -1,0 +1,46 @@
+{
+  "name": "Color",
+  "type": "object",
+  "properties": {
+    "family_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "color_hex": {
+      "type": "string"
+    },
+    "products_count": {
+      "type": "number",
+      "default": 0
+    },
+    "stock": {
+      "type": "number",
+      "default": 0
+    },
+    "compra_aberto": {
+      "type": "number",
+      "default": 0
+    },
+    "coverage_days": {
+      "type": "number",
+      "default": 0
+    },
+    "consumo_mes": {
+      "type": "number",
+      "default": 0
+    },
+    "criticos": {
+      "type": "number",
+      "default": 0
+    },
+    "peak_mes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "family_id",
+    "name"
+  ]
+}

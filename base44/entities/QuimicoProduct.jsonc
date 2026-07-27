@@ -1,0 +1,35 @@
+{
+  "name": "QuimicoProduct",
+  "type": "object",
+  "properties": {
+    "family_id": {
+      "type": "string"
+    },
+    "item_id": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "colecao": {
+      "type": "string"
+    },
+    "estoque": {
+      "type": "number",
+      "default": 0
+    },
+    "estoque_eadi": {
+      "type": "number",
+      "default": 0
+    },
+    "compra": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "family_id",
+    "item_id",
+    "descricao"
+  ]
+}

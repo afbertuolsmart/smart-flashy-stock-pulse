@@ -1,0 +1,30 @@
+{
+  "name": "TransferPurchaseOrder",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string"
+    },
+    "item_id": {
+      "type": "string"
+    },
+    "num_oc": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "qtd_aberto": {
+      "type": "number",
+      "default": 0
+    },
+    "data_entrega": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "product_id",
+    "item_id",
+    "num_oc"
+  ]
+}

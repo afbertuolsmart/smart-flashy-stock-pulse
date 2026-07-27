@@ -1,0 +1,21 @@
+{
+  "name": "ConsumoMovimento",
+  "type": "object",
+  "properties": {
+    "produto_id": {
+      "type": "string"
+    },
+    "data_movto": {
+      "type": "string",
+      "format": "date"
+    },
+    "qtd": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "produto_id",
+    "data_movto"
+  ]
+}

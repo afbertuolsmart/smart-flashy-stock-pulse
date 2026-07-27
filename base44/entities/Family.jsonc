@@ -1,0 +1,32 @@
+{
+  "name": "Family",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "products_count": {
+      "type": "number",
+      "default": 0
+    },
+    "stock": {
+      "type": "number",
+      "default": 0
+    },
+    "compras_aberto": {
+      "type": "number",
+      "default": 0
+    },
+    "ordens_compra": {
+      "type": "number",
+      "default": 0
+    },
+    "criticos": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

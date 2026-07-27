@@ -1,0 +1,60 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "family_id": {
+      "type": "string"
+    },
+    "color_id": {
+      "type": "string"
+    },
+    "produto_id": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "string"
+    },
+    "estoque": {
+      "type": "number",
+      "default": 0
+    },
+    "estoque_eadi": {
+      "type": "number",
+      "default": 0
+    },
+    "estoque_paraguai": {
+      "type": "number",
+      "default": 0
+    },
+    "compra": {
+      "type": "number",
+      "default": 0
+    },
+    "consumo_mes": {
+      "type": "number",
+      "default": 0
+    },
+    "cobertura": {
+      "type": "string"
+    },
+    "compra_ideal": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Cr\u00edtico",
+        "Aten\u00e7\u00e3o",
+        "Ok",
+        "Sem consumo"
+      ],
+      "default": "Ok"
+    }
+  },
+  "required": [
+    "family_id",
+    "color_id",
+    "produto_id",
+    "descricao"
+  ]
+}
